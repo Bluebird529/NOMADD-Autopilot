@@ -1,3 +1,5 @@
+Full transparency this was made with the use of Google Gemini
+
 NOMADD Autopilot is a BepInEx plugin for Nuclear Option that hooks into the game at launch using Harmony to add an in-flight autopilot and tactical UI without replacing the game's core flight system. It stays inside the player's control loop, reads aircraft telemetry and map coordinates, draws client-side route and orbit overlays on the map, and adds altitude/speed brackets and status cycling to the HUD. It also registers autopilot actions into Rewired and exposes them at the bottom of the Game bindings menu so you can assign your own controls.
 Manual Installation:
 Make sure BepInEx 5 is already set up in your Nuclear Option installation folder (the same directory as NuclearOption.exe).
