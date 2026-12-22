@@ -1,0 +1,11 @@
+NOMADD Autopilot v0.6.6 - Complete Full-Archive Build (Option B: Bottom of Game Tab)
+====================================================================================
+All 8 project files included in this archive:
+1. NOMADD.Autopilot.csproj  - v0.6.6, explicit UnityEngine*.dll references
+2. Plugin.cs                - v0.6.6, restores explicit PatchAll(typeof(AutopilotPatches)) + ApplyManualRewiredPatches(_harmony) and logs exact active Harmony patch count (13 patches)
+3. CautionSystem.cs         - procedural connect/disconnect chimes + AircraftActionsReport integration
+4. AutopilotController.cs   - full-height Bernoulli-style rounded Figure-8 lobes, stadium Racetrack outward arcs, forward-window + heading-aligned lobe tracking, true arc-length look-ahead & v^2*kappa/g curvature bank, wingtip-tangent ORB HERE placement, ALT+SPD keybind toggle preserves active lateral modes
+5. AutopilotPatches.cs      - class-level [HarmonyPatch], real InputManager_Base.Awake() prefix + MainMenuResourceLoader.CreateRewiredInstance prefix using UserData.AddActionCategory() and UserData.AddAction() (populates actionCategoryMap natively), Option B ControlMapper sync appending Autopilot to the bottom of the Game tab (both ActionCategory and Action list modes supported, unambiguous ControlMapper.Initialize() & parameterless Open() hooks, ControlsMenu.EditBindings prefix), plus AccessibilityMenu.UpdateOrAddColorPickers prefix for Simple-mode tooltips alongside Advanced-mode ColorTheme/Theme tooltips
+6. HudApReadout.cs          - native 3D PhysicalHUD + 2D Legacy HUD readouts with tightened R[xxxxft] (xxx) radar-alt bracket clearance and single-site keybind polling
+7. LocalMapOverlay.cs       - world-meter pattern sampling scaled by mapDisplayFactor, Racetrack straightaway midpoint chevrons, Figure-8 open center diamond marker, directional chevrons on all 3 orbit patterns
+8. MapAutopilotUI.cs        - fixed VirtualMFD Update() fallback when maximizedMapCanvas is non-null, zero Unity Outline components anywhere (including cloned dropdown children), hollow 4-edge 1.5px borders on every button/input/dropdown, FontStyles.Bold + +4pt typography matching TARGET SELECTION, 116px label column, full-width header divider, and updated idle footer hint (BINDINGS: GAME (BOTTOM))
